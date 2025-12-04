@@ -1,0 +1,190 @@
+Top tokens (lemmatized):
+
+---- Martin ----
+aldric          32
+eye             29
+cold            20
+alysanne        19
+like            18
+torran          17
+could           17
+voice           15
+say             15
+shadow          14
+come            14
+sword           13
+would           12
+merek           12
+heart           11
+stand           10
+house           10
+father          10
+darkness        10
+still           10
+
+---- RJ_Lovecraft ----
+cosmic          7
+eldritch        5
+amidst          5
+juliet          5
+romeo           5
+ancient         4
+fate            4
+mortal          4
+love            4
+verona          3
+echo            3
+whisper         3
+forbidden       3
+tale            3
+bore            3
+embrace         3
+force           3
+city            2
+pact            2
+tragedy         2
+
+---- RJ_Martin ----
+house           5
+amidst          5
+romeo           5
+juliet          4
+love            4
+passion         3
+fate            3
+city            2
+verona          2
+capulet         2
+montague        2
+feud            2
+star-crossed    2
+hall            2
+twisted         2
+ancient         2
+thorn           2
+whisper         2
+secret          2
+garden          2
+
+---- RJ_Tolkein ----
+juliet          7
+verona          5
+amidst          5
+romeo           5
+land            4
+love            4
+woven           3
+fate            3
+upon            3
+discord         3
+tragic          3
+eternal         3
+despair         3
+among           2
+ancient         2
+tale            2
+thread          2
+tapestry        2
+fair            2
+s               2
+
+Top tokens (stemmed):
+
+---- Martin ----
+aldric          32
+eye             29
+cold            20
+alysann         19
+like            18
+torran          17
+could           17
+shadow          15
+dark            15
+voic            15
+said            14
+sword           13
+would           12
+merek           12
+heart           11
+come            11
+hous            10
+father          10
+still           10
+edric           10
+
+---- RJ_Lovecraft ----
+cosmic          7
+eldritch        5
+fate            5
+amidst          5
+juliet          5
+romeo           5
+ancient         4
+mortal          4
+love            4
+verona          3
+echo            3
+whisper         3
+forbidden       3
+tale            3
+bore            3
+embrac          3
+forc            3
+citi            2
+pact            2
+tragedi         2
+
+---- RJ_Martin ----
+hous            5
+amidst          5
+romeo           5
+juliet          4
+love            4
+passion         3
+fate            3
+citi            2
+verona          2
+capulet         2
+montagu         2
+feud            2
+star-cross      2
+hall            2
+twist           2
+ancient         2
+thorn           2
+whisper         2
+secret          2
+garden          2
+
+---- RJ_Tolkein ----
+juliet          7
+verona          5
+amidst          5
+romeo           5
+land            4
+love            4
+woven           3
+fate            3
+upon            3
+discord         3
+tragic          3
+etern           3
+despair         3
+sorrow          3
+among           2
+ancient         2
+tale            2
+thread          2
+tapestri        2
+fair            2
+
+Named entity counts:
+Martin               179
+RJ_Lovecraft         15
+RJ_Martin            14
+RJ_Tolkein           23
+
+Trigram overlap with the last text:
+Martin               -> RJ_Tolkein: 0.000
+RJ_Lovecraft         -> RJ_Tolkein: 0.000
+RJ_Martin            -> RJ_Tolkein: 0.011
